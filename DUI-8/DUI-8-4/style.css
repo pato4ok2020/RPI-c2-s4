@@ -1,0 +1,16 @@
+#chess-field {
+    border-collapse: collapse;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 32px;
+}
+
+#chess-field th, #chess-field td {
+    width: 60px;
+    height: 60px;
+    border: 2px solid black;
+    padding: 0;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 32px;
+}

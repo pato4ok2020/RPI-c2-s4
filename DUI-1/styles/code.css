@@ -1,0 +1,54 @@
+:root {
+    --keyword-color: #A778DD;
+    --string-color: #98C379;
+    --var-param-field-color: #E06C75;
+    --type-color: #A778DD;
+    --classname-color: #E5C07B;
+    --comment-color: #7F848E;
+    --method-color: #43A3EF;
+    --number-color: #D19A61;
+}
+
+pre.code {
+    background-color: #23272E;
+    border-width: 2px;
+    border-color: #338590;
+    border-style: solid;
+    color: rgb(192, 192, 192);
+    overflow-x: auto;
+    padding: 0 10px 0 10px;
+}
+
+span.keyword {
+    color: var(--keyword-color);
+}
+
+span.string {
+    color: var(--string-color);
+}
+
+span.var, span.param, span.field {
+    color: var(--var-param-field-color);
+}
+
+span.type {
+    color: var(--type-color);
+}
+
+span.classname {
+    color: var(--classname-color);
+}
+
+span.comment {
+    color: var(--comment-color);
+}
+
+span.method {
+    color: var(--method-color);
+}
+
+span.number {
+    color: var(--number-color);
+}
+
+@media print {}

@@ -1,0 +1,38 @@
+html {
+    font-size: 16px;
+}
+
+caption, th {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+caption {
+    background-color: #B3E545;
+}
+
+td {
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    background-color: #E4EDD1;
+}
+
+tbody tr td:last-child {
+    background-color: #FFA985;
+}
+
+tbody tr td:nth-last-child(2) {
+    background-color: #FFF200;
+}
+
+tbody tr td:hover {
+    background-color: #99D9EA;
+}
+
+tbody tr td:active {
+    background-color: #6fcae3
+}
+
+tbody tr td.empty-data {
+    background-color: white;
+}

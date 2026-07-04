@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="main.js" defer></script>
+    <title>Крестики-нолики</title>
+</head>
+
+<body>
+    <header>
+        <h1>Крестики-нолики</h1>
+    </header>
+
+    <nav id="start-screen">
+        <button id="btn-play">Играть</button>
+        <button id="btn-stats">Статистика</button>
+    </nav>
+
+    <form id="nickname-form" class="hidden">
+        <h2>Новая партия</h2>
+        <div>
+            <label for="p1-input">Игрок 1</label><br>
+            <input id="p1-input" type="text" maxlength="20" placeholder="Никнейм">
+            <span class="error-msg hidden" id="p1-err"></span>
+        </div>
+        <div>
+            <label for="p2-input">Игрок 2</label><br>
+            <input id="p2-input" type="text" maxlength="20" placeholder="Никнейм">
+            <span class="error-msg hidden" id="p2-err"></span>
+        </div>
+        <span class="error-msg hidden" id="same-err"></span><br>
+        <button id="btn-start-game">Начать</button>
+        <button id="btn-back-start" type="button">Назад</button>
+    </form>
+
+    <div id="game-screen" class="hidden">
+        <p id="cur-player"></p>
+        <p id="winner"></p>
+
+        <table id="battlefield">
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+
+        <div id="size-buttons">
+            <button id="big-figure">Большая</button>
+            <button id="normal-figure">Средняя</button>
+            <button id="small-figure">Маленькая</button>
+        </div>
+
+        <div class="figures-balance-wrapper">
+            <table class="figures-balance">
+                <tr>
+                    <td class="big cross-color">x</td>
+                    <td class="normal cross-color">x</td>
+                    <td class="small cross-color">x</td>
+                </tr>
+                <tr id="amount-crosses">
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+            <table class="figures-balance">
+                <tr>
+                    <td class="big nought-color">o</td>
+                    <td class="normal nought-color">o</td>
+                    <td class="small nought-color">o</td>
+                </tr>
+                <tr id="amount-noughts">
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </table>
+        </div>
+
+        <div id="logs"></div>
+
+        <button id="btn-play-again" class="hidden">Сыграть ещё раз</button>
+        <button id="btn-to-start" type="button">На главную</button>
+    </div>
+
+    <div id="stats-screen" class="hidden">
+        <h2>Статистика</h2>
+        <div id="stats-content"></div>
+        <button id="btn-back-stats" type="button">Назад</button>
+    </div>
+
+</body>
+
+</html>

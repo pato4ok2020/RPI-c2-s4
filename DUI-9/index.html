@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <title> Форма </title>
+</head>
+
+<body>
+    <form>
+        <h1>Регистрация</h1>
+
+        <fieldset>
+            <legend>Как вас зовут?</legend>
+
+            <div class="form-row">
+                <label for="last_name" class="required">Фамилия:</label>
+                <input type="text" name="last_name" placeholder="Фамилия" id="last_name">
+                <small class="error"></small>
+            </div>
+
+            <div class="form-row">
+                <label for="first_name" class="required">Имя:</label>
+                <input type="text" name="first_name" id="first_name" placeholder="Имя">
+                <small class="error"></small>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Личная информация</legend>
+
+            <div class="form-row textarea-row">
+                <label for="about_me">О себе:</label>
+                <textarea name="about_me" id="about_me" placeholder="О себе" rows="4"></textarea>
+            </div>
+
+            <div class="form-row">
+                <label for="age" class="required">Возвраст:</label>
+                <input type="number" name="age" id="age" placeholder="Возраст">
+                <small class="error"></small>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Аккаунт</legend>
+
+            <div class="form-row">
+                <label for="email" class="required">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="example@mail.com">
+                <small class="error"></small>
+                <br>
+            </div>
+
+            <div class="form-row">
+                <label for="password" class="required">Придумайте надежный пароль:</label>
+                <input type="password" name="password" id="password" placeholder="пароль">
+                <small class="error"></small>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend class="required">Ваш пол</legend>
+
+            <label for="man" class="mobile-visible">мужской</label>
+            <input type="radio" name="sex" value="мужской" id="man" checked>
+            <br>
+            <label for="woman" class="mobile-visible">женский</label>
+            <input type="radio" name="sex" value="женский" id="woman">
+        </fieldset>
+
+        <fieldset>
+            <legend>Соглашения</legend>
+
+            <input type="checkbox" name="advetising_sending" id="advetising_sending">
+            <label for="advetising_sending" class="mobile-visible">Получать рассылку</label>
+            <br>
+
+            <input type="checkbox" name="terms_of_service" id="terms_of_service">
+            <label for="terms_of_service" class="required mobile-visible">
+                Согласен с пользовательским соглашением
+            </label>
+            <small class="error"></small>
+        </fieldset>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+</body>
+
+</html>

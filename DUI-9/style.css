@@ -1,0 +1,135 @@
+html {
+    font-size: 62.5%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: green;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+p, label, input, legend {
+    font-size: 1.6rem;
+}
+
+form {
+    width: 60%;
+    background-color: rgb(232, 255, 232);
+    border: 2px solid green;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+fieldset {
+    width: 95%;
+    margin: 5px;
+}
+
+label, input, textarea {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+input, textarea, fieldset {
+    border: 1px solid rgb(0, 222, 0);
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:hover, textarea:hover {
+    border-color: rgb(0, 142, 0);
+}
+
+input:focus, textarea:focus {
+    outline: 1px solid green;
+}
+
+input[type="radio"]:focus, input[type="checkbox"]:focus {
+    outline: none;
+}
+
+div.form-row {
+    display: flex;
+    align-items: left;
+    gap: 5px;
+    margin: 5px;
+}
+
+div.textarea-row {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+div.form-row input {
+    flex: 1;
+}
+
+
+
+.required::after {
+    content: "*";
+    color: red;
+}
+
+button[type="submit"] {
+    margin-top: 10px;
+    background-color: white;
+    font-weight: bold;
+    border: 2px solid green;
+    border-radius: 5px;
+}
+
+button[type="submit"]:hover {
+    outline: 1px solid green;
+    background-color: rgb(186, 250, 196);
+}
+
+button[type="submit"]:active {
+    outline: 2px solid green;
+    background-color: rgb(156, 253, 170);
+}
+
+@media (max-width: 600px) {
+    :root {
+        --default-font-size: 12px;
+    }
+
+    form {
+        width: 80%;
+    }
+
+    label {
+        display: none;
+    }
+
+    label.mobile-visible {
+        display: inline;
+    }
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    max-width: 300px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    display: block;
+    margin-top: 5px;
+}

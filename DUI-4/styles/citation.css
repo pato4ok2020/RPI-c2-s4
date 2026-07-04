@@ -1,0 +1,17 @@
+.citation {
+    display: flex;
+    background: 
+        url("../images/citation-background.jpg"),
+        linear-gradient(
+        green 50%
+    );
+}
+
+.citation__image {
+    align-self: flex-start;
+    width: 100px;
+}
+
+.citation__block {
+    align-self: flex-end;
+}

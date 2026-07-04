@@ -1,0 +1,198 @@
+html {
+    font-size: 62.5%;
+    font-family: sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-size: 3.6rem;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.8rem;
+    text-align: center;
+}
+
+p, td, label, input, button {
+    font-size: 2rem;
+}
+
+#start-screen {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#nickname-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+#nickname-form div {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 4px 8px;
+    font-size: 2rem;
+    border: 1px solid black;
+}
+
+input.input-error {
+    border-color: red;
+}
+
+.error-msg {
+    color: red;
+    font-size: 1.6rem;
+    margin-top: 3px;
+}
+
+#game-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#battlefield {
+    width: 300px;
+    height: 300px;
+    border-collapse: collapse;
+}
+
+#battlefield td {
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    user-select: none;
+}
+
+#battlefield td.winning {
+    background-color: lightgreen;
+}
+
+#battlefield td.big {
+    font-size: 6rem;
+}
+
+#battlefield td.normal {
+    font-size: 4rem;
+}
+
+#battlefield td.small {
+    font-size: 2rem;
+}
+
+.cross-color {
+    color: blue;
+}
+
+.nought-color {
+    color: red;
+}
+
+#size-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+#size-buttons button.checked {
+    background-color: red;
+}
+
+.figures-balance-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.figures-balance {
+    width: 300px;
+    border-collapse: collapse;
+}
+
+.figures-balance td {
+    border: 1px solid black;
+    width: 100px;
+    height: 80px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.figures-balance td.big {
+    font-size: 4rem;
+}
+
+.figures-balance td.normal {
+    font-size: 3rem;
+}
+
+.figures-balance td.small {
+    font-size: 2rem;
+}
+
+#logs {
+    width: 400px;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid black;
+    padding: 8px;
+}
+
+#logs p {
+    margin: 2px 0;
+    font-size: 1.6rem;
+}
+
+#winner {
+    font-size: 2.4rem;
+    font-weight: bold;
+    color: green;
+    min-height: 3rem;
+}
+
+#stats-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#stats-content {
+    width: 600px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+#stats-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.6rem;
+}
+
+#stats-content th,
+#stats-content td {
+    border: 1px solid black;
+    padding: 4px 8px;
+    text-align: center;
+}
+
+#stats-content th {
+    background-color: #eee;
+}
